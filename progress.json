@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:11:50.550Z",
+  "generated_at": "2026-12-25T09:33:33.255Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -169,6 +169,19 @@
       "last_pushed_at": "2026-12-25T09:11:49.311Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:902": {
+      "kind": "problem",
+      "id": "902",
+      "title": "Implement BatchNorm2d from Scratch (training mode)",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/902",
+      "path": "problems/0902-implement-batchnorm2d-from-scratch-training-mode",
+      "first_solved_at": "2026-12-25T09:33:31.773Z",
+      "last_pushed_at": "2026-12-25T09:33:31.773Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
