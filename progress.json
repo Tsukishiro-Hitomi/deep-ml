@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:33:33.255Z",
+  "generated_at": "2026-12-25T09:33:52.697Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -179,9 +179,9 @@
       "url": "https://www.deep-ml.com/problems/902",
       "path": "problems/0902-implement-batchnorm2d-from-scratch-training-mode",
       "first_solved_at": "2026-12-25T09:33:31.773Z",
-      "last_pushed_at": "2026-12-25T09:33:31.773Z",
+      "last_pushed_at": "2026-12-25T09:33:51.468Z",
       "language": "python",
-      "lines": 10
+      "lines": 9
     }
   }
 }
